@@ -6,7 +6,8 @@
 - Moja aplikacja powstaje w [PR #2](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/2), gałąź `app-implementation`.
 - Gałąź `main` zostaje bazą startową kursu z materiałami i aktualizacjami.
 
-**Czat**
+**Podsumowanie i czat**
+- [Podsumowanie - dzień 2](course-materials/zoom-summary-chat-history/day-2-summary.md)
 - [Historia czatu - dzień 2](course-materials/zoom-summary-chat-history/day-2-chat-history.md)
 
 **Prompty i slajdy z dnia 2**
