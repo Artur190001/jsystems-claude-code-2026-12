@@ -1,0 +1,120 @@
+{
+  "$source": "https://jsystems.pl/ (computed styles, extracted 2026-12-03)",
+  "colors": {
+    "brand": {
+      "primary": "#800000",
+      "primaryBright": "#A00000",
+      "primaryDeep": "#8B0000",
+      "logoRed": "#ED1C24",
+      "logoGray": "#656263",
+      "accent": "#006EE9",
+      "error": "#FF7A7A",
+      "success": "#2E7D32",
+      "successLight": "#8FD694",
+      "warningBg": "#FFF8E1"
+    },
+    "background": {
+      "default": "#FFFFFF",
+      "light": "#DEDEDE",
+      "dark": "#0D1117",
+      "darker": "#0B0F1A",
+      "darkSurface": "#111827",
+      "darkMaroon": "#1A0000",
+      "glass": "rgba(255, 255, 255, 0.04)",
+      "glassBorder": "rgba(255, 255, 255, 0.08)",
+      "chip": "rgba(255, 255, 255, 0.15)",
+      "topBar": "rgba(128, 0, 0, 0.92)",
+      "successBg": "#E8F5E9",
+      "accentBg": "rgba(0, 110, 233, 0.1)",
+      "overlay": "rgba(0, 0, 0, 0.45)"
+    },
+    "text": {
+      "primary": "#000000",
+      "heading": "#1A1A1A",
+      "secondary": "#555555",
+      "muted": "#888888",
+      "onDark": "#FFFFFF",
+      "onDarkHeading": "#F0F0F0",
+      "onDarkSecondary": "rgba(255, 255, 255, 0.85)",
+      "onDarkMuted": "rgba(255, 255, 255, 0.5)",
+      "onDarkSubtle": "#C0C0C0",
+      "link": "#800000",
+      "price": "#FF7A7A"
+    },
+    "gradient": {
+      "primaryCta": "linear-gradient(135deg, #8B0000, #A00000, #8B0000)",
+      "heroMotto": "linear-gradient(135deg, rgba(128, 0, 0, 0.85), rgba(160, 0, 0, 0.7))"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "Poppins, \"Poppins Fallback\", Arial, sans-serif",
+      "source": "Google Fonts: https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;0,800;1,400;1,700&display=swap",
+      "icons": "Font Awesome 6 Free"
+    },
+    "fontWeights": { "regular": 400, "medium": 500, "semibold": 600, "bold": 700, "extrabold": 800 },
+    "fontSize": {
+      "xs": "11px",
+      "sm": "14px",
+      "base": "16px",
+      "md": "18px",
+      "lg": "20px",
+      "xl": "22px",
+      "2xl": "25.6px",
+      "3xl": "32px",
+      "4xl": "36px"
+    },
+    "lineHeight": { "tight": "1.25", "base": "1.3", "relaxed": "1.6" },
+    "letterSpacing": { "normal": "normal", "button": "0.5px", "label": "0.3px", "motto": "4px" }
+  },
+  "spacing": {
+    "1": "4px", "2": "8px", "3": "12px", "4": "16px",
+    "5": "20px", "6": "24px", "7": "28px", "8": "32px",
+    "10": "40px", "12": "50px", "14": "60px"
+  },
+  "borderRadius": {
+    "none": "0px",
+    "sm": "6px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "badge": "20px",
+    "full": "50px",
+    "circle": "50%"
+  },
+  "shadows": {
+    "card": "0 8px 32px rgba(0, 0, 0, 0.12)",
+    "raised": "0 4px 20px rgba(0, 0, 0, 0.2)",
+    "soft": "0 6px 30px rgba(0, 0, 0, 0.14)",
+    "brandGlow": "0 4px 25px rgba(128, 0, 0, 0.3)",
+    "brandGlowStrong": "0 6px 28px rgba(128, 0, 0, 0.48)",
+    "whiteButton": "0 4px 25px rgba(0, 0, 0, 0.25)"
+  },
+  "components": {
+    "button": {
+      "primary": { "backgroundColor": "#800000", "color": "#FFFFFF", "padding": "14px 50px", "borderRadius": "50px", "fontSize": "20px", "fontWeight": 700, "border": "1px solid #800000", "boxShadow": "0 4px 25px rgba(128, 0, 0, 0.3)", "letterSpacing": "0.5px" },
+      "primaryGradient": { "backgroundImage": "linear-gradient(135deg, #8B0000, #A00000, #8B0000)", "color": "#FFFFFF", "padding": "22px 60px", "borderRadius": "50px", "fontSize": "22px", "fontWeight": 800, "border": "1px solid rgba(255, 255, 255, 0.15)" },
+      "white": { "backgroundColor": "#FFFFFF", "color": "#800000", "padding": "12px 35px", "borderRadius": "50px", "fontSize": "17px", "fontWeight": 600 },
+      "outlineOnDark": { "backgroundColor": "transparent", "color": "#FFFFFF", "padding": "14px 50px", "borderRadius": "50px", "fontSize": "24px", "fontWeight": 600, "border": "1px solid #FFFFFF" },
+      "search": { "backgroundColor": "#800000", "color": "#FFFFFF", "padding": "16px 30px", "borderRadius": "0 8px 8px 0", "fontSize": "16px", "fontWeight": 700 },
+      "iconRound": { "backgroundColor": "#FFFFFF", "color": "#800000", "borderRadius": "50%", "border": "1px solid #E6E6E6", "boxShadow": "0 4px 14px rgba(0, 0, 0, 0.12)" }
+    },
+    "topBar": { "backgroundColor": "rgba(128, 0, 0, 0.92)", "color": "#FFFFFF", "padding": "11px 24px", "fontSize": "17px", "letterSpacing": "0.3px" },
+    "header": { "backgroundColor": "transparent (over hero image)", "padding": "20px 50px", "fontSize": "18px" },
+    "nav": { "color": "#000000", "fontSize": "18px", "fontWeight": 700, "activeOrCta": "#800000" },
+    "heroMotto": { "backgroundImage": "linear-gradient(135deg, rgba(128, 0, 0, 0.85), rgba(160, 0, 0, 0.7))", "color": "#FFFFFF", "padding": "14px 36px", "borderRadius": "50px", "fontSize": "25.6px", "fontWeight": 800, "textTransform": "uppercase", "letterSpacing": "4px", "border": "1px solid rgba(255, 255, 255, 0.3)" },
+    "input": { "backgroundColor": "#FFFFFF", "color": "#333333", "padding": "8px 14px", "fontSize": "14px", "fontWeight": 500, "borderRadius": "50px (header search)" },
+    "textarea": { "backgroundColor": "#FFFFFF", "color": "#000000", "padding": "14px 18px", "borderRadius": "8px", "fontSize": "16px" },
+    "badge": {
+      "success": { "backgroundColor": "#E8F5E9", "color": "#2E7D32", "padding": "5px 13px", "borderRadius": "20px", "fontSize": "14px", "fontWeight": 700 },
+      "hot": { "backgroundColor": "#800000", "color": "#FFFFFF", "fontSize": "11px", "fontWeight": 800 }
+    },
+    "cardOnDark": { "backgroundColor": "rgba(255, 255, 255, 0.04)", "border": "1px solid rgba(255, 255, 255, 0.08)", "borderRadius": "12px" },
+    "cardOnLight": { "backgroundColor": "#FFFFFF", "borderRadius": "16px", "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.12)" },
+    "sectionHeading": {
+      "onDark": { "color": "#F0F0F0", "fontSize": "32px", "fontWeight": 800 },
+      "onLight": { "color": "#1A1A1A", "fontSize": "36px", "fontWeight": 700 }
+    },
+    "footer": { "contactBand": "#800000", "headingColor": "#FFFFFF", "headingSize": "34px", "linkColumnHeading": "#800000" }
+  }
+}
