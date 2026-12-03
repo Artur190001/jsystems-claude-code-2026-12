@@ -17,6 +17,14 @@
 - [Slajdy: Implementacja](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/Prezentacja_05_Implementacja.html)
 - [Agent Teams vs subagenci](https://code.claude.com/docs/en/agent-teams)
 
+**Ctrl+G na Windows (micro, Fresh i inne edytory w terminalu)**
+- Na Windows edytor otwarty przez Ctrl+G w Claude Code nie reaguje na klawisze. Rozwiązanie: [nakładka `tui-edit.cmd`](course-materials/agent-configs/claude/windows-tui-editor/README.md), która otwiera edytor w osobnym oknie.
+- Konfigurację zrobi za Ciebie agent. Wklej ten prompt w Claude Code w repozytorium kursu:
+  ```text
+  Configure the Ctrl+G Windows TUI editor fix by following
+  course-materials/agent-configs/claude/windows-tui-editor/AGENTS.md
+  ```
+
 ## Po pierwszym dniu (2.12)
 
 **Czat i slajdy**
