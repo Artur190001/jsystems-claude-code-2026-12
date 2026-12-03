@@ -1,5 +1,21 @@
 # UPDATES !!!
 
+## Po drugim dniu (3.12)
+
+**Projekt z zajęć**
+- Moja aplikacja powstaje w [PR #2](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/2), gałąź `app-implementation`.
+- Gałąź `main` zostaje bazą startową kursu z materiałami i aktualizacjami.
+
+**Czat**
+- [Historia czatu - dzień 2](course-materials/zoom-summary-chat-history/day-2-chat-history.md)
+
+**Prompty i slajdy z dnia 2**
+- [PRD: aplikacja z danymi, Jev i SQL](course-materials/Prompt%20examples/PRD-electronics-returns-jev-sql-app.md)
+- [ADR: TypeScript, Jev i SQLite](course-materials/Prompt%20examples/ADR-generation-typescript-vercel-ai-sdk-jev-sqlite.md) · [ADR dla Javy](course-materials/Prompt%20examples/ADR-generation-java-openai-sdk-angular-material.md)
+- [Prompt do planu](course-materials/Prompt%20examples/Plan-SubAgents-matrix-dependency-map.md)
+- [Slajdy: Implementacja](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/Prezentacja_05_Implementacja.html)
+- [Agent Teams vs subagenci](https://code.claude.com/docs/en/agent-teams)
+
 ## Po pierwszym dniu (2.12)
 
 **Czat i slajdy**
