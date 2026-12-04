@@ -164,7 +164,7 @@ How AI changes developer careers - key insights from the 2026 future-of-work res
 
 #### 📺 YouTube
 
-- [Theo T3](https://www.youtube.com/@t3dotgg) — from TS, Web App and startup perspective
+- [Theo T3](https://www.youtube.com/@theo) — from TS, Web App and startup perspective
 - [Nate B Jones](https://www.youtube.com/@NateBJones) — Deep thoughts on AI architecture, insights, deep dives
 - [Silicon Valley Girl](https://www.youtube.com/@SiliconValleyGirl) — from startup and woman perspective, interviews
 - [Alex Ziskind](https://www.youtube.com/@AZisk) — from Hardware perspective, testing GPUs, Local AI Models, Benchmarks
