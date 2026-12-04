@@ -1,5 +1,22 @@
 # UPDATES !!!
 
+## Po trzecim dniu (4.12)
+
+**Projekt z zajęć**
+- [PR #2](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/2), gałąź `app-implementation`: pełna implementacja aplikacji ze zrzutami ekranu i Code Review od agentów, których skonfigurowaliśmy dziś w GitHub Actions.
+- [PR #38](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/38), gałąź `ci/claude-pr-review`: GitHub Actions z PR-Agent i Claude Code do Code Review w procesach CI/CD.
+- [PR #37](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/37), gałąź `skill/write-implementation-plan`: skill do planowania, stworzony na podstawie naszej sesji tworzenia planu i uwag do niego, żeby agenci nie powtarzali tych błędów.
+- Gałąź `main` zostaje bazą startową kursu z materiałami i aktualizacjami.
+
+**Czat**
+- [Historia czatu - dzień 3](course-materials/zoom-summary-chat-history/day-3-chat-history.md)
+
+**Nowe materiały z dnia 3**
+- [Osobne konto Claude Code na firmowym laptopie](course-materials/agent-configs/claude/separate-course-account/README.md): polecenie `claude-course`, bez zmiany zmiennych środowiskowych Windows.
+- [Przykłady Code Review w CI/CD](course-materials/cicd-headless) · [mój workflow Claude Review](https://github.com/EdukeyTeam/agent-toolbox/blob/main/.github/workflows/claude-review-reusable.yml)
+- [Skill do pracy z legacy code](https://github.com/EdukeyTeam/agent-toolbox/tree/main/skills/legacy-codebase-workflows)
+- [Checklista po szkoleniu](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/checklisty.html#harness)
+
 ## Po drugim dniu (3.12)
 
 **Projekt z zajęć**
