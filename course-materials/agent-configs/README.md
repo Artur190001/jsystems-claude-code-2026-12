@@ -30,7 +30,7 @@ The browser on your own computer cannot hand the login back to a VM, so log in w
 
 ### A course account next to your company account
 
-Give each account its own config directory so logins, settings and history stay apart: `CODEX_HOME` for Codex (functions in [codex/separate-course-account/README.md](codex/separate-course-account/README.md)) and [`CLAUDE_CONFIG_DIR`](https://code.claude.com/docs/en/authentication) for Claude Code, for example in PowerShell:
+Give each account its own config directory so logins, settings and history stay apart: `CODEX_HOME` for Codex (functions in [codex/separate-course-account/README.md](codex/separate-course-account/README.md)) and [`CLAUDE_CONFIG_DIR`](https://code.claude.com/docs/en/authentication) for Claude Code. Full Claude Code guide with a `claude-course.cmd` wrapper that needs no environment variable or PATH changes, login checks and what stays shared: [claude/separate-course-account/README.md](claude/separate-course-account/README.md). Short PowerShell version:
 
 ```powershell
 function claude-course { $prev = $env:CLAUDE_CONFIG_DIR; try { $env:CLAUDE_CONFIG_DIR = "$HOME\.claude-course"; claude @args } finally { $env:CLAUDE_CONFIG_DIR = $prev } }
