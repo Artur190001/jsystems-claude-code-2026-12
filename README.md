@@ -23,7 +23,7 @@
 ## Po drugim dniu (3.12)
 
 **Projekt z zajęć**
-- Moja aplikacja powstaje w [PR #2](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/2), gałąź `app-implementation`.
+- Dokumenty aplikacji powstały w [PR #3](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/3), gałąź `prd-adr-plan`: [PRD](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/blob/prd-adr-plan/docs/PRD.md), [ADR](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/tree/prd-adr-plan/docs/ADR), [plan implementacji](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/blob/prd-adr-plan/docs/plans/decision-copilot-implementation-plan.md), [wytyczne designu](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/blob/prd-adr-plan/docs/design-guidelines.md).
 - Gałąź `main` zostaje bazą startową kursu z materiałami i aktualizacjami.
 
 **Podsumowanie i czat**
