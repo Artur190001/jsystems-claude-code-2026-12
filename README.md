@@ -11,6 +11,9 @@
 **Czat**
 - [Historia czatu - dzień 3](course-materials/zoom-summary-chat-history/day-3-chat-history.md)
 
+**Pytania i odpowiedzi**
+- [Nowe odpowiedzi na Wasze pytania](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/pytania.html): przegląd planu przez "świeżego" agenta przed implementacją, automatyczne wznowienie po limicie 5h a Monitor, skille zamiast własnych agentów (i dlaczego subagenci zostają).
+
 **Nowe materiały z dnia 3**
 - [Osobne konto Claude Code na firmowym laptopie](course-materials/agent-configs/claude/separate-course-account/README.md): polecenie `claude-course`, bez zmiany zmiennych środowiskowych Windows.
 - [Przykłady Code Review w CI/CD](course-materials/cicd-headless) · [mój workflow Claude Review](https://github.com/EdukeyTeam/agent-toolbox/blob/main/.github/workflows/claude-review-reusable.yml)
