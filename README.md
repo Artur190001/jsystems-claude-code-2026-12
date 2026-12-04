@@ -8,7 +8,8 @@
 - [PR #37](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/pull/37), gałąź `skill/write-implementation-plan`: skill do planowania, stworzony na podstawie naszej sesji tworzenia planu i uwag do niego, żeby agenci nie powtarzali tych błędów.
 - Gałąź `main` zostaje bazą startową kursu z materiałami i aktualizacjami.
 
-**Czat**
+**Podsumowanie i czat**
+- [Podsumowanie - dzień 3](course-materials/zoom-summary-chat-history/day-3-summary.md)
 - [Historia czatu - dzień 3](course-materials/zoom-summary-chat-history/day-3-chat-history.md)
 
 **Pytania i odpowiedzi**

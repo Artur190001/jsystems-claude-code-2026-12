@@ -52,7 +52,7 @@ Wiadomości publiczne w kolejności chronologicznej. Reakcje oznaczają zliczeni
   explain me what is worktree, where it was created, how does it work?
 
 - **10:19 — Łukasz Matuszewski:** delegowanie headless, np.:  
-  claude -p "follow instructions from: /docs/.agent-briefs/T02-scaffold-app.md" -m "haiku"
+  claude -p "follow instructions from: /docs/.agent-briefs/T02-scaffold-app.md" --model "haiku"
 
 - **10:19 — Łukasz Matuszewski:** codex exec "xxx"
 
